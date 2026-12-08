@@ -7,7 +7,7 @@ My background combines quantitative problem solving, engineering systems, automa
 ## What I'm Working On
 
 - Machine learning and data mining
-- Python and SQL-based data analysis
+- Python and SQL based data analysis
 - Relational database design with PostgreSQL
 - Artificial intelligence and knowledge representation
 - Software engineering in Python, C++, Java, and C#
@@ -18,14 +18,14 @@ My background combines quantitative problem solving, engineering systems, automa
 
 My graduate and personal projects include:
 
-- Machine learning on continuous glucose-monitoring data
+- Machine learning on continuous glucose monitoring data
 - Classification, clustering, feature engineering, and model evaluation
 - PostgreSQL database design and analytical SQL
 - Markov chain modeling and stochastic analysis
-- Autonomous-agent and path-planning problems
+- Autonomous agent and path-planning problems
 - Answer Set Programming and knowledge representation
-- Post-quantum cryptography
-- Grammar analysis and compiler-related algorithms
+- Post quantum cryptography
+- Grammar analysis and compiler related algorithms
 - Engineering automation and data-processing workflows
 
 ## Technical Skills
