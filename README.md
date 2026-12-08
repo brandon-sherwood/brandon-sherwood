@@ -1,6 +1,6 @@
 # Hi, I'm Brandon Sherwood
 
-I'm a physics-trained engineer and Master of Computer Science candidate at Arizona State University, with interests spanning data science, machine learning, artificial intelligence, software engineering, and scientific computing.
+I'm a physics trained engineer and Master of Computer Science candidate at Arizona State University, with interests spanning data science, machine learning, artificial intelligence, software engineering, and scientific computing.
 
 My background combines quantitative problem solving, engineering systems, automation, data analysis, and computer science. Professionally, I work as an EMI/EMC Engineer II and technical department lead, where I support automated data acquisition, instrumentation, troubleshooting, statistical validation, systems integration, and technical process improvement.
 
